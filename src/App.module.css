@@ -1,73 +1,18 @@
-.page {
-  height: 100vh;
-  max-height: 100vh;
-  overflow-y: auto;
-  scroll-snap-type: y mandatory;
-  --title: bold 9.0rem/0.8em var(--ff);
-  overscroll-behavior-y: none;
-}
-
-.page section {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  --padding: 5;
-  min-height: calc(100vh - var(--padding) * 2vh);
-  width: calc(100vw - var(--padding) * 2vw);
-  overflow: hidden;
-  padding-left: calc(var(--padding) * 1vw);
-  padding-right: calc(var(--padding) * 1vw);
-  padding-top: calc(var(--padding) * 1vh);
-  padding-bottom: calc(var(--padding) * 1vh);
-}
-
-.infoWrapper {
-    max-height: 50vh;
+.siteNav {
+    position: fixed;
+    padding: 1%;
     display: flex;
+    justify-content: space-between;
+    gap: var(--margin-xl);
+    z-index: 10;
 }
 
-.infoWrapper img {
-    display: block;
-    max-height: 100%;
-    width: auto;
-}
-
-.about {
-  background-color: var(--light);
-  scroll-snap-align: start;
-}
-
-.about h1, .projects h1 {
-  font: var(--title);
-  color: var(--dark);
-}
-
-.about p, .projects p {
+.siteNav a {
+    text-decoration: none;
+    color: black;
     font: var(--h3);
 }
 
-.contact h1 {
-  font: var(--title);
-  color: var(--light);
-  margin-top: 0;
-
-}
-
-.contact p {
-    font: var(--h3);
-    color: var(--light);
-}
-
-.projects {
-  background-color: var(--neutral);
-  scroll-snap-align: center;
-  scroll-snap-stop: always;
-}
-
-.contact {
-  background-color: var(--dark);
-  scroll-snap-align: end;
-
-  font: var(--title);
-  color: var(--light);
+.siteNav a:hover {
+    text-decoration: underline;
 }
