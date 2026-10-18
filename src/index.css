@@ -26,7 +26,7 @@ body {
 
   --h1: bold 1.75rem/0.6em var(--ff);
   --h2: bold 1.5rem/1.0em var(--ff);
-  --h3: 600 1.25rem/1.2em var(--ff);
+  --h3: 1.25rem/1.2em var(--ff);
   --h4: 600 1.125rem/1.4em var(--ff);
   --p: 0.875rem/1.2em var(--ff);
   --small: 0.75rem/0em var(--ff);
