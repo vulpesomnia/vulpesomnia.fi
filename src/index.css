@@ -14,14 +14,10 @@ body {
   --margin-xxl: 2.5rem;
   
   /* Colors */
-  --gray10: hsl(0, 0%, 10%);
-  --gray30: hsl(0, 0%, 30%);
-  --gray50: hsl(0, 0%, 50%);
-  --gray70: hsl(0, 0%, 70%);
-  --gray90: hsl(0, 0%, 90%);
-
-  --primary: #f59542;
-  --secondary: #035efc;
+  /*--white: #F1F3E0;*/
+  --light: #F6F0D7;
+  --neutral: #C5D89D;
+  --dark: #89986D;
 
   /* Typescale */
   --ff: Inter, sans-serif;

@@ -3,14 +3,15 @@ import styles from './App.module.css'
 function App() {
   return (
     <>
-      <div className="page">
-        <section className={styles.test}>
-          Who I am
+      <div className={styles.page}>
+        <section className={styles.about}>
+          <h1>Hey, I'm Tommy!</h1>
+          <p></p>
         </section>
-        <section className={styles.test2}>
+        <section className={styles.projects}>
           What I've worked on
         </section>
-        <section className={styles.test3}>
+        <section className={styles.contact}>
           Get in touch
         </section>
       </div>
