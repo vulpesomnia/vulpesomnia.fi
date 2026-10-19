@@ -12,7 +12,7 @@
   flex-direction: column;
   justify-content: space-between;
   --padding: 5;
-  min-height: calc(100vh - var(--padding) * 2vh);
+  height: calc(100vh - var(--padding) * 2vh);
   width: calc(100vw - var(--padding) * 2vw);
   overflow: hidden;
   padding-left: calc(var(--padding) * 1vw);
@@ -22,15 +22,16 @@
 }
 
 .infoWrapper {
-    height: 50vh;
-    display: flex;
-    justify-content: space-around;
+  min-height: 0;
+  flex: 1;
+  display: flex;
+  justify-content: space-around;
 }
 
 .infoWrapper img {
-    display: block;
-    max-height: 100%;
-    width: auto;
+  display: block;
+  max-height: 100%;
+  width: auto;
 }
 
 .about {
@@ -38,14 +39,17 @@
   scroll-snap-align: start;
 }
 
-.about h1, .projects h1 {
+.about h1,
+.projects h1 {
   font: var(--title);
   color: var(--dark);
 }
 
-.about p, .projects p {
-    font: var(--h3);
-    max-width: 50vw;
+.about p,
+.projects p {
+  font: var(--h3);
+  max-width: 50vw;
+  min-width: 50vw;
 }
 
 .contact h1 {
@@ -55,8 +59,8 @@
 }
 
 .contact p {
-    font: var(--h3);
-    color: var(--light);
+  font: var(--h3);
+  color: var(--light);
 }
 
 .projects {

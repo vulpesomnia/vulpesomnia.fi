@@ -1,6 +1,6 @@
 .siteNav {
     position: fixed;
-    padding: 1%;
+    padding: var(--margin-m);
     display: flex;
     justify-content: space-between;
     gap: var(--margin-xl);

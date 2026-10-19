@@ -19,10 +19,11 @@ function Home() {
           <h1>What I've worked on</h1>
           <div className={styles.infoWrapper}>
             <p>
-              I've modelled <a target="_blank" href="https://github.com/vulpesomnia/moose-simulation">moose</a> and <a>salmon</a> populations.
-              I've also made games such as <a target="_blank" href="https://github.com/vulpesomnia/regal-run">Regal Run</a> and <a target="_blank" href="https://github.com/vulpesomnia/laboratorial">Laboratorial</a>.
+              I've modelled <a target="_blank" href="https://github.com/vulpesomnia/moose-simulation">moose counting using LiDAR drones</a> with Python and <a>salmon migration fluctuations</a> with Rust.
+              I've also made games such as <a target="_blank" href="https://github.com/vulpesomnia/regal-run">Regal Run</a> with Pygame and <a target="_blank" href="https://github.com/vulpesomnia/laboratorial">Laboratorial</a> with Unity.
               All of my personal projects can be seen on my <a target="_blank" href="https://github.com/vulpesomnia">Github</a> page.
             </p>
+            <img src="ProjectCards.png" alt="Images of my projects" />
           </div>
         </section>
         <section className={styles.contact}>
@@ -32,7 +33,7 @@ function Home() {
             email send form here! github and linkedin logos below
           </p>
           </div>
-          <p className={styles.footer}>&copy; 2026 Tommy Kroon</p>
+          <p className={styles.footer}>&copy; {new Date().getFullYear()} Tommy Kroon</p>
         </section>
       </div>
     </>
