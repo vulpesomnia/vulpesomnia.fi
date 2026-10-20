@@ -3,8 +3,26 @@
   max-height: 100vh;
   overflow-y: auto;
   scroll-snap-type: y mandatory;
-  --title: bold 9.0rem/0.8em var(--ff);
   overscroll-behavior-y: none;
+  --title: bold 9.0rem/0.8em var(--ff);
+}
+
+@media screen and (max-width: 800px) {
+  .page {
+    --title: bold 3.0rem/0.8em var(--ff);
+  }
+  .infoWrapper {
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .infoWrapper img {
+    max-width: 100%;
+    min-height: 0;
+  }
+  .page .infoWrapper > p {
+    width: 75%;
+  }
 }
 
 .page section {
@@ -21,11 +39,16 @@
   padding-bottom: calc(var(--padding) * 1vh);
 }
 
+.page p {
+  text-align: justify;
+  width: 50%;
+}
+
 .infoWrapper {
   min-height: 0;
   flex: 1;
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
 }
 
 .infoWrapper img {
@@ -48,8 +71,6 @@
 .about p,
 .projects p {
   font: var(--h3);
-  max-width: 50vw;
-  min-width: 50vw;
 }
 
 .contact h1 {
@@ -83,4 +104,25 @@
   bottom: 0px;
   left: 0px;
   margin: var(--margin-m);
+}
+
+.page .contactLogo {
+  --length: 2.5rem;
+  width: var(--length);
+  height: var(--length);
+  filter: brightness(0) saturate(100%) invert(100%) sepia(7%) saturate(5402%) hue-rotate(334deg) brightness(101%) contrast(89%);
+}
+
+.page .contactLogos {
+  display: flex;
+  gap: var(--margin-s);
+  justify-content: center;
+  height: 2.5rem;
+}
+
+.page .contact .infoWrapper {
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  gap: var(--margin-s);
 }
