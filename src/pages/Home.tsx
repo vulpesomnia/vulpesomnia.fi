@@ -1,5 +1,4 @@
 import styles from './Home.module.css'
-import EmailForm from '../components/EmailForm.tsx'
 
 function Home() {
   return (
