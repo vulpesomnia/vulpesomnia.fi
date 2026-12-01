@@ -9,7 +9,7 @@ function Home() {
           <div className={styles.infoWrapper}>
             <p>
               I'm currently a computer science student at the University of Helsinki.
-              I've had an internship as a frontend developer for <a target="_blank" href="https://psil.fi">Päivölä Student Innovation Lab</a>.
+              I've worked part-time as a frontend developer for <a target="_blank" href="https://psil.fi">Päivölä Student Innovation Lab</a>.
               I've also participated in <a target="_blank" href="https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/eucys_en">the European Contest for Young Scientists</a> and won the <a target="_blank" href="https://www.uni-kiel.de/en/research/priority-research-areas/details/news/20260930-eucys">KMS Ocean Futures award</a>.
             </p>
             <img src="TommyKroon.png" alt="Picture of Tommy Kroon" />
